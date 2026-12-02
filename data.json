@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-02",
     "dataSource": "生意社基准价 (100ppi.com)",
     "note": "特种材料（ADC12/A356.2/紫铜棒/磷酸铁/VC/NCM/电解液/石墨/金属铽）生意社未覆盖，标注为参考价"
   },
@@ -9,24 +9,23 @@
       "id": "alum",
       "group": "铝系材料",
       "name": "汇总铝 / A00铝锭",
-      "price": 22918,
+      "price": 22963,
       "unit": "元/吨",
-      "low52w": 21460,
+      "low52w": 21640,
       "high52w": 25273,
       "suggestion": "观望",
       "suggestionType": "flat",
       "sourceName": "生意社",
       "sourceUrl": "https://www.100ppi.com",
       "chartVolatility": 0.008,
-      "chartTrend": -0.0339,
+      "chartTrend": 0.002,
       "analysis": {
         "position": "中位",
-        "positionPct": 38.2,
-        "trendLabel": "明显下跌",
-        "trendPct": -3.4,
-        "summary": "当前处于52周中位区间，本月明显下跌（-3.4%），52周范围 21,460-25,273元/吨。",
+        "positionPct": 36.4,
+        "trendLabel": "震荡",
+        "trendPct": 0.2,
+        "summary": "本月震荡（+0.2%），52周范围 21,640-25,273元/吨。",
         "keyPoints": [
-          "近期跌幅较大（月-3.4%），可能接近底部，关注反弹信号",
           "价格处于中位区间，建议按需采购、控制合理库存"
         ]
       }
@@ -86,25 +85,24 @@
       "id": "gold",
       "group": "贵金属",
       "name": "金 99.99%",
-      "price": 785,
+      "price": 776,
       "unit": "元/克",
       "low52w": 761,
       "high52w": 1243,
-      "suggestion": "底部关注",
+      "suggestion": "择机买入",
       "suggestionType": "up",
       "sourceName": "生意社",
       "sourceUrl": "https://www.100ppi.com",
       "chartVolatility": 0.012,
-      "chartTrend": -0.0981,
+      "chartTrend": -0.0107,
       "analysis": {
         "position": "低位",
-        "positionPct": 5.0,
-        "trendLabel": "明显下跌",
-        "trendPct": -9.8,
-        "summary": "当前处于52周低位区间，本月明显下跌（-9.8%），52周范围 761-1,243元/克。",
+        "positionPct": 3.1,
+        "trendLabel": "小幅下跌",
+        "trendPct": -1.1,
+        "summary": "当前处于52周低位区间，本月小幅下跌（-1.1%），52周范围 761-1,243元/克。",
         "keyPoints": [
-          "价格处于5%分位，接近年度低位，安全边际较高",
-          "近期跌幅较大（月-9.8%），可能接近底部，关注反弹信号",
+          "价格处于3%分位，接近年度低位，安全边际较高",
           "如有明确使用计划，可适当提前锁定部分用量"
         ]
       }
@@ -113,25 +111,24 @@
       "id": "silver",
       "group": "贵金属",
       "name": "银 99.99%",
-      "price": 10458,
+      "price": 10261,
       "unit": "元/千克",
       "low52w": 9556,
       "high52w": 30645,
-      "suggestion": "底部关注",
+      "suggestion": "择机买入",
       "suggestionType": "up",
       "sourceName": "生意社",
       "sourceUrl": "https://www.100ppi.com",
       "chartVolatility": 0.015,
-      "chartTrend": -0.1914,
+      "chartTrend": -0.0188,
       "analysis": {
         "position": "低位",
-        "positionPct": 4.3,
-        "trendLabel": "明显下跌",
-        "trendPct": -19.1,
-        "summary": "当前处于52周低位区间，本月明显下跌（-19.1%），52周范围 9,556-30,645元/千克。",
+        "positionPct": 3.3,
+        "trendLabel": "小幅下跌",
+        "trendPct": -1.9,
+        "summary": "当前处于52周低位区间，本月小幅下跌（-1.9%），52周范围 9,556-30,645元/千克。",
         "keyPoints": [
-          "价格处于4%分位，接近年度低位，安全边际较高",
-          "近期跌幅较大（月-19.1%），可能接近底部，关注反弹信号",
+          "价格处于3%分位，接近年度低位，安全边际较高",
           "如有明确使用计划，可适当提前锁定部分用量"
         ]
       }
@@ -140,24 +137,23 @@
       "id": "copper",
       "group": "基础有色金属",
       "name": "铜",
-      "price": 97068,
+      "price": 97695,
       "unit": "元/吨",
-      "low52w": 87403,
+      "low52w": 88735,
       "high52w": 112753,
       "suggestion": "观望",
       "suggestionType": "flat",
       "sourceName": "生意社",
       "sourceUrl": "https://www.100ppi.com",
       "chartVolatility": 0.012,
-      "chartTrend": -0.1229,
+      "chartTrend": 0.0065,
       "analysis": {
         "position": "中位",
-        "positionPct": 38.1,
-        "trendLabel": "明显下跌",
-        "trendPct": -12.3,
-        "summary": "当前处于52周中位区间，本月明显下跌（-12.3%），52周范围 87,403-112,753元/吨。",
+        "positionPct": 37.3,
+        "trendLabel": "震荡",
+        "trendPct": 0.7,
+        "summary": "本月震荡（+0.7%），52周范围 88,735-112,753元/吨。",
         "keyPoints": [
-          "近期跌幅较大（月-12.3%），可能接近底部，关注反弹信号",
           "价格处于中位区间，建议按需采购、控制合理库存"
         ]
       }
@@ -166,25 +162,24 @@
       "id": "tin",
       "group": "基础有色金属",
       "name": "锡",
-      "price": 321960,
+      "price": 321620,
       "unit": "元/吨",
-      "low52w": 300610,
+      "low52w": 304940,
       "high52w": 447020,
-      "suggestion": "底部关注",
+      "suggestion": "择机买入",
       "suggestionType": "up",
       "sourceName": "生意社",
       "sourceUrl": "https://www.100ppi.com",
       "chartVolatility": 0.01,
-      "chartTrend": -0.1697,
+      "chartTrend": -0.0011,
       "analysis": {
         "position": "低位",
-        "positionPct": 14.6,
-        "trendLabel": "明显下跌",
-        "trendPct": -17.0,
-        "summary": "当前处于52周低位区间，本月明显下跌（-17.0%），52周范围 300,610-447,020元/吨。",
+        "positionPct": 11.7,
+        "trendLabel": "震荡",
+        "trendPct": -0.1,
+        "summary": "本月震荡（-0.1%），52周范围 304,940-447,020元/吨。",
         "keyPoints": [
-          "价格处于15%分位，接近年度低位，安全边际较高",
-          "近期跌幅较大（月-17.0%），可能接近底部，关注反弹信号",
+          "价格处于12%分位，接近年度低位，安全边际较高",
           "如有明确使用计划，可适当提前锁定部分用量"
         ]
       }
@@ -193,7 +188,7 @@
       "id": "nickel",
       "group": "基础有色金属",
       "name": "镍",
-      "price": 120183,
+      "price": 119283,
       "unit": "元/吨",
       "low52w": 115050,
       "high52w": 153933,
@@ -202,15 +197,15 @@
       "sourceName": "生意社",
       "sourceUrl": "https://www.100ppi.com",
       "chartVolatility": 0.015,
-      "chartTrend": 0.0067,
+      "chartTrend": -0.0075,
       "analysis": {
         "position": "低位",
-        "positionPct": 13.2,
+        "positionPct": 10.9,
         "trendLabel": "震荡",
-        "trendPct": 0.7,
-        "summary": "本月震荡（+0.7%），52周范围 115,050-153,933元/吨。",
+        "trendPct": -0.8,
+        "summary": "本月震荡（-0.8%），52周范围 115,050-153,933元/吨。",
         "keyPoints": [
-          "价格处于13%分位，接近年度低位，安全边际较高",
+          "价格处于11%分位，接近年度低位，安全边际较高",
           "如有明确使用计划，可适当提前锁定部分用量"
         ]
       }
@@ -246,7 +241,7 @@
       "name": "镨钕金属",
       "price": 895000,
       "unit": "元/吨",
-      "low52w": 685000,
+      "low52w": 697500,
       "high52w": 1110000,
       "suggestion": "观望",
       "suggestionType": "flat",
@@ -256,10 +251,10 @@
       "chartTrend": 0.0347,
       "analysis": {
         "position": "中位",
-        "positionPct": 49.4,
+        "positionPct": 47.9,
         "trendLabel": "明显上涨",
         "trendPct": 3.5,
-        "summary": "当前处于52周中位区间，本月明显上涨（+3.5%），52周范围 685,000-1,110,000元/吨。",
+        "summary": "当前处于52周中位区间，本月明显上涨（+3.5%），52周范围 697,500-1,110,000元/吨。",
         "keyPoints": [
           "近期涨势偏强（月+3.5%），建议关注供需面和政策变化",
           "价格处于中位区间，建议按需采购、控制合理库存"
@@ -298,7 +293,7 @@
       "name": "镨钕氧化物",
       "price": 727500,
       "unit": "元/吨",
-      "low52w": 570000,
+      "low52w": 577500,
       "high52w": 895000,
       "suggestion": "观望",
       "suggestionType": "flat",
@@ -308,10 +303,10 @@
       "chartTrend": 0.0246,
       "analysis": {
         "position": "中位",
-        "positionPct": 48.5,
+        "positionPct": 47.2,
         "trendLabel": "小幅上涨",
         "trendPct": 2.5,
-        "summary": "当前处于52周中位区间，本月小幅上涨（+2.5%），52周范围 570,000-895,000元/吨。",
+        "summary": "当前处于52周中位区间，本月小幅上涨（+2.5%），52周范围 577,500-895,000元/吨。",
         "keyPoints": [
           "价格处于中位区间，建议按需采购、控制合理库存"
         ]
@@ -533,10 +528,7 @@
     },
     "贵金属": {
       "summary": "关注买入：金 99.99%、银 99.99%",
-      "alerts": [
-        "⚠️ 金 99.99% 月跌9.8%",
-        "⚠️ 银 99.99% 月跌19.1%"
-      ],
+      "alerts": [],
       "buySignals": [
         "金 99.99%",
         "银 99.99%"
@@ -545,10 +537,7 @@
     },
     "基础有色金属": {
       "summary": "关注买入：锡、镍",
-      "alerts": [
-        "⚠️ 铜 月跌12.3%",
-        "⚠️ 锡 月跌17.0%"
-      ],
+      "alerts": [],
       "buySignals": [
         "锡",
         "镍"
